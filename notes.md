@@ -4,6 +4,8 @@
 >Below I will have some notes, links to references and whatnots. This most likely will change as I figure out whether I need mixed usage of the various tools/APIs, even adjusting the scope of the project to be smaller if a simpler approach suffices.
 >
 >
+To get the server running: `npx expo start`
+>
 >
 **References**:
 >
